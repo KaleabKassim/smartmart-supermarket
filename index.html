@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartMart Supermarket - Fresh Groceries Delivered</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>SmartMart</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="products.html" class="nav-link">Products</a></li>
+                <li><a href="cart.html" class="nav-link">Cart <span id="cart-count">0</span></a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="user.html" class="nav-link">Account</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button class="theme-toggle" id="theme-toggle" title="Toggle Dark Mode">🌙</button>
+                <button class="logout-btn" id="logout-btn" style="display: none;" title="Logout">Logout</button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Fresh Groceries Delivered to Your Doorstep</h1>
+            <p>Quality products, competitive prices, and fast delivery</p>
+            <a href="products.html" class="btn-primary">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="categories">
+        <div class="container">
+            <h2>Shop by Category</h2>
+            <div class="category-grid">
+                <div class="category-card" data-category="fruits" onclick="navigateToCategory('fruits')">
+                    <div class="category-icon">
+                        <img src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=200&h=200&fit=crop&crop=center" alt="Fruits & Vegetables" loading="lazy">
+                    </div>
+                    <h3>Fruits & Vegetables</h3>
+                    <p>Fresh and organic produce</p>
+                </div>
+                <div class="category-card" data-category="dairy" onclick="navigateToCategory('dairy')">
+                    <div class="category-icon">
+                        <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?w=200&h=200&fit=crop&crop=center" alt="Dairy Products" loading="lazy">
+                    </div>
+                    <h3>Dairy Products</h3>
+                    <p>Milk, cheese, and more</p>
+                </div>
+                <div class="category-card" data-category="meat" onclick="navigateToCategory('meat')">
+                    <div class="category-icon">
+                        <img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=200&h=200&fit=crop&crop=center" alt="Meat & Fish" loading="lazy">
+                    </div>
+                    <h3>Meat & Fish</h3>
+                    <p>Premium quality meats</p>
+                </div>
+                <div class="category-card" data-category="beverages" onclick="navigateToCategory('beverages')">
+                    <div class="category-icon">
+                        <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=200&h=200&fit=crop&crop=center" alt="Beverages" loading="lazy">
+                    </div>
+                    <h3>Beverages</h3>
+                    <p>Refreshing drinks</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SmartMart</h3>
+                    <p>Your trusted supermarket for fresh groceries</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="https://www.instagram.com/kaleab_kassim?igsh=OTA2bTFjenQ2ODhh" class="social-link">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SmartMart Supermarket. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account - SmartMart Supermarket</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>SmartMart</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="products.html" class="nav-link">Products</a></li>
+                <li><a href="cart.html" class="nav-link">Cart <span id="cart-count">0</span></a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="user.html" class="nav-link active">Account</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button class="theme-toggle" id="theme-toggle" title="Toggle Dark Mode">🌙</button>
+                <button class="logout-btn" id="logout-btn" style="display: none;" title="Logout">Logout</button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- User Account Section -->
+    <section class="user-section">
+        <div class="container">
+            <!-- Login/Register Forms -->
+            <div class="auth-container" id="auth-container">
+                <div class="auth-tabs">
+                    <button class="auth-tab active" data-tab="login">Login</button>
+                    <button class="auth-tab" data-tab="register">Register</button>
+                </div>
+
+                <!-- Login Form -->
+                <div class="auth-form" id="login-form">
+                    <h2>Welcome Back!</h2>
+                    <form id="login-form-element">
+                        <div class="form-group">
+                            <label for="login-email">Email</label>
+                            <input type="email" id="login-email" name="email" required>
+                            <span class="error-message" id="login-email-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="login-password">Password</label>
+                            <input type="password" id="login-password" name="password" required>
+                            <span class="error-message" id="login-password-error"></span>
+                        </div>
+                        <button type="submit" class="btn-primary">Login</button>
+                        <p class="admin-link">
+                            <a href="admin.html">Admin Login</a>
+                        </p>
+                    </form>
+                </div>
+
+                <!-- Register Form -->
+                <div class="auth-form" id="register-form" style="display: none;">
+                    <h2>Create Account</h2>
+                    <form id="register-form-element">
+                        <div class="form-group">
+                            <label for="register-name">Full Name</label>
+                            <input type="text" id="register-name" name="name" required>
+                            <span class="error-message" id="register-name-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="register-email">Email</label>
+                            <input type="email" id="register-email" name="email" required>
+                            <span class="error-message" id="register-email-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="register-password">Password</label>
+                            <input type="password" id="register-password" name="password" required>
+                            <span class="error-message" id="register-password-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="register-confirm">Confirm Password</label>
+                            <input type="password" id="register-confirm" name="confirm" required>
+                            <span class="error-message" id="register-confirm-error"></span>
+                        </div>
+                        <button type="submit" class="btn-primary">Create Account</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- User Dashboard (Hidden initially) -->
+            <div class="user-dashboard" id="user-dashboard" style="display: none;">
+                <div class="dashboard-header">
+                    <h1>My Account</h1>
+                    <button class="btn-secondary" id="logout-btn">Logout</button>
+                </div>
+
+                <div class="dashboard-content">
+                    <div class="dashboard-sidebar">
+                        <div class="user-info">
+                            <div class="user-avatar">👤</div>
+                            <h3 id="user-name">John Doe</h3>
+                            <p id="user-email">john@example.com</p>
+                        </div>
+                        <nav class="dashboard-nav">
+                            <button class="dashboard-nav-btn active" data-section="profile">Profile</button>
+                            <button class="dashboard-nav-btn" data-section="orders">Order History</button>
+                            <button class="dashboard-nav-btn" data-section="addresses">Addresses</button>
+                            <button class="dashboard-nav-btn" data-section="preferences">Preferences</button>
+                        </nav>
+                    </div>
+
+                    <div class="dashboard-main">
+                        <!-- Profile Section -->
+                        <div class="dashboard-section active" id="profile-section">
+                            <h2>Profile Information</h2>
+                            <form class="profile-form" id="profile-form">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="profile-name">Full Name</label>
+                                        <input type="text" id="profile-name" name="name" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="profile-email">Email</label>
+                                        <input type="email" id="profile-email" name="email" required>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="profile-phone">Phone</label>
+                                        <input type="tel" id="profile-phone" name="phone">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="profile-birthday">Birthday</label>
+                                        <input type="date" id="profile-birthday" name="birthday">
+                                    </div>
+                                </div>
+                                <button type="submit" class="btn-primary">Update Profile</button>
+                            </form>
+                        </div>
+
+                        <!-- Orders Section -->
+                        <div class="dashboard-section" id="orders-section">
+                            <h2>Order History</h2>
+                            <div class="orders-list" id="orders-list">
+                                <!-- Orders will be dynamically loaded -->
+                            </div>
+                        </div>
+
+                        <!-- Addresses Section -->
+                        <div class="dashboard-section" id="addresses-section">
+                            <h2>Delivery Addresses</h2>
+                            <button class="btn-primary add-address-btn" id="add-address-btn">Add New Address</button>
+                            <div class="addresses-list" id="addresses-list">
+                                <!-- Addresses will be dynamically loaded -->
+                            </div>
+                        </div>
+
+                        <!-- Preferences Section -->
+                        <div class="dashboard-section" id="preferences-section">
+                            <h2>Preferences</h2>
+                            <div class="preferences-form">
+                                <div class="form-group">
+                                    <label>
+                                        <input type="checkbox" id="email-notifications"> 
+                                        Email Notifications
+                                    </label>
+                                </div>
+                                <div class="form-group">
+                                    <label>
+                                        <input type="checkbox" id="sms-notifications"> 
+                                        SMS Notifications
+                                    </label>
+                                </div>
+                                <div class="form-group">
+                                    <label>
+                                        <input type="checkbox" id="promotional-emails"> 
+                                        Promotional Emails
+                                    </label>
+                                </div>
+                                <div class="form-group">
+                                    <label for="preferred-delivery">Preferred Delivery Time</label>
+                                    <select id="preferred-delivery">
+                                        <option value="morning">Morning (8AM - 12PM)</option>
+                                        <option value="afternoon">Afternoon (12PM - 6PM)</option>
+                                        <option value="evening">Evening (6PM - 10PM)</option>
+                                    </select>
+                                </div>
+                                <button class="btn-primary">Save Preferences</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SmartMart</h3>
+                    <p>Your trusted supermarket for fresh groceries</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SmartMart Supermarket. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
