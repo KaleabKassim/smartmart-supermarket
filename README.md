@@ -66,7 +66,7 @@ chmod +x push-to-github.sh
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/smartmart-supermarket.git
+git clone https://github.com/KaleabKassim/smartmart-supermarket.git
 cd smartmart-supermarket
 ```
 
@@ -275,7 +275,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 For support:
 - 📧 Email: support@smartmart.com
-- 🐛 Issues: [GitHub Issues](https://github.com/YOUR_USERNAME/smartmart-supermarket/issues)
+- 🐛 Issues: [GitHub Issues](https://github.com/KaleabKassim/smartmart-supermarket/issues)
 - 📖 Documentation: See README.md and DEPLOYMENT.md
 
 ## Roadmap 🗺️
@@ -295,6 +295,8 @@ For support:
 
 **SmartMart Supermarket** - Fresh groceries delivered to your doorstep! 🛒✨
 
-Made with ❤️ by [Your Name]
+Made with ❤️ by [Kaleab Kassim](https://github.com/KaleabKassim)
 
 ⭐ Star this repository if you found it helpful!
+
+**Repository:** https://github.com/KaleabKassim/smartmart-supermarket

@@ -65,10 +65,14 @@ echo "4. Choose Public or Private"
 echo "5. DO NOT initialize with README, .gitignore, or license"
 echo "6. Click 'Create repository'"
 echo ""
+echo "Your repository will be at:"
+echo "https://github.com/KaleabKassim/smartmart-supermarket"
+echo ""
 read -p "Press Enter when you've created the repository..."
 
 echo ""
-read -p "Enter your GitHub username: " github_username
+read -p "Enter your GitHub username (default: KaleabKassim): " github_username
+github_username=${github_username:-KaleabKassim}
 read -p "Enter repository name (default: smartmart-supermarket): " repo_name
 repo_name=${repo_name:-smartmart-supermarket}
 

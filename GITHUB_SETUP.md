@@ -50,19 +50,22 @@ git commit -m "Initial commit: SmartMart Supermarket - Full-stack e-commerce web
    - **DO NOT** check any boxes (no README, .gitignore, or license)
 3. Click **"Create repository"**
 
+Your repository will be at: **https://github.com/KaleabKassim/smartmart-supermarket**
+3. Click **"Create repository"**
+
 ### 9️⃣ Connect Local Repository to GitHub
 Copy the commands from GitHub (they look like this):
 
 **Option A: HTTPS (Easier for beginners)**
 ```bash
-git remote add origin https://github.com/YOUR_USERNAME/smartmart-supermarket.git
+git remote add origin https://github.com/KaleabKassim/smartmart-supermarket.git
 git branch -M main
 git push -u origin main
 ```
 
 **Option B: SSH (More secure, no password needed)**
 ```bash
-git remote add origin git@github.com:YOUR_USERNAME/smartmart-supermarket.git
+git remote add origin git@github.com:KaleabKassim/smartmart-supermarket.git
 git branch -M main
 git push -u origin main
 ```
@@ -82,7 +85,7 @@ If using HTTPS, you'll be asked for:
 7. Use this token as your password when pushing
 
 ### ✅ Verify Upload
-1. Go to your GitHub repository URL
+1. Go to your GitHub repository URL: **https://github.com/KaleabKassim/smartmart-supermarket**
 2. Refresh the page
 3. You should see all your files!
 
@@ -156,7 +159,7 @@ git init
 **Solution:**
 ```bash
 git remote remove origin
-git remote add origin https://github.com/YOUR_USERNAME/smartmart-supermarket.git
+git remote add origin https://github.com/KaleabKassim/smartmart-supermarket.git
 ```
 
 ### Issue: "failed to push some refs"
@@ -226,7 +229,7 @@ Your SmartMart Supermarket project is now on GitHub!
 
 **Share your repository:**
 ```
-https://github.com/YOUR_USERNAME/smartmart-supermarket
+https://github.com/KaleabKassim/smartmart-supermarket
 ```
 
 **Next Steps:**

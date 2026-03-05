@@ -65,10 +65,16 @@ echo 4. Choose Public or Private
 echo 5. DO NOT initialize with README, .gitignore, or license
 echo 6. Click "Create repository"
 echo.
+echo Your repository will be at:
+echo https://github.com/KaleabKassim/smartmart-supermarket
+echo.
 pause
 
 echo.
-set /p github_username="Enter your GitHub username: "
+set /p github_username="Enter your GitHub username (default: KaleabKassim): "
+if "%github_username%"=="" (
+    set github_username=KaleabKassim
+)
 set /p repo_name="Enter repository name (default: smartmart-supermarket): "
 if "%repo_name%"=="" (
     set repo_name=smartmart-supermarket

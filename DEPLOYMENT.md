@@ -37,9 +37,8 @@ git commit -m "Initial commit: SmartMart Supermarket - Complete e-commerce websi
 6. Click "Create repository"
 
 ### Step 6: Connect to GitHub Repository
-Replace `YOUR_USERNAME` with your GitHub username:
 ```bash
-git remote add origin https://github.com/YOUR_USERNAME/smartmart-supermarket.git
+git remote add origin https://github.com/KaleabKassim/smartmart-supermarket.git
 ```
 
 ### Step 7: Push to GitHub
@@ -57,7 +56,7 @@ ssh-keygen -t ed25519 -C "your.email@example.com"
 cat ~/.ssh/id_ed25519.pub
 
 # Then use SSH URL instead
-git remote add origin git@github.com:YOUR_USERNAME/smartmart-supermarket.git
+git remote add origin git@github.com:KaleabKassim/smartmart-supermarket.git
 git branch -M main
 git push -u origin main
 ```
